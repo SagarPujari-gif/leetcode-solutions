@@ -1,6 +1,7 @@
 # LeetCode Solutions
 
 Name: Sagar Pujari
+
 Roll Number: R25EF229
 
 Personal LeetCode practice log — part of B25GE0101 portfolio
