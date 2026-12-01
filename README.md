@@ -1,13 +1,14 @@
 # LeetCode Solutions
 
-Name: Sagar Pujari
-
-Roll Number: R25EF229
+Name:Sagar Pujari
+Roll Number:R25EF229
 
 Personal LeetCode practice log — part of B25GE0101 portfolio
 
 ## Table of Contents
-- [Arrays & Strings](./arrays-strings)[cite: 1]
-- [Basic Algorithms](./basic-algorithms)[cite: 1]
-- [Stacks](./stacks)[cite: 1]
-- [Linked Lists](./linked-lists)[cite: 1]
+
+- [01. Arrays & Strings](./01-arrays-strings/)
+- [02. Basic Algorithms](./02-basic-algorithms/)
+- [03. Stacks](./03-stacks/)
+- [04. Linked Lists](./04-linked-lists/)
+- [Progress Tracker](./PROGRESS.md)
