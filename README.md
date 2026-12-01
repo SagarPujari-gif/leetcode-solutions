@@ -1,20 +1,12 @@
-# LeetCode Solutions & DSA Portfolio (C)
+# LeetCode Solutions
 
-A structured collection of Data Structures and Algorithms (DSA) solutions written in **C**, compiled with strict GCC flags, and verified locally with custom edge-case tests before LeetCode submission.
+Name: Sagar Pujari
+Roll Number: R25EF229
 
-## Repository Structure
-- `01-arrays-strings/` — Hashing, frequency counting, sliding window, and prefix/suffix arrays (Problems 01–05)
-- `02-basic-algorithms/` — Binary search and Kadane's algorithm (Problems 06–07)
-- `03-stacks/` — Stack bracket matching (Problem 08)
-- `04-linked-lists/` — Pointer manipulation (Bonus Problem 09)
-- [`PROGRESS.md`](./PROGRESS.md) — Running log of solved problems, Big-O complexities, and dates
+Personal LeetCode practice log — part of B25GE0101 portfolio
 
-## Naming Convention
-Each problem consists of two separate files inside its topic folder:
-1. `NN-problem-name.c` — Solution function + local `main()` driver with sample and edge-case tests
-2. `NN-problem-name.md` — Problem link, approach explanation, and time/space complexity
-
-## Local Compilation & Testing
-```powershell
-gcc -Wall -Wextra -Werror <folder>/<NN-problem-name>.c -o test.exe
-.\test.exe
+## Table of Contents
+- [Arrays & Strings](./arrays-strings)[cite: 1]
+- [Basic Algorithms](./basic-algorithms)[cite: 1]
+- [Stacks](./stacks)[cite: 1]
+- [Linked Lists](./linked-lists)[cite: 1]
